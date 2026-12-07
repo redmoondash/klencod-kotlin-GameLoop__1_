@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Game Loop</string>
+    <string name="accessibility_description">يستخدم للضغط والتحريك داخل اللعبة تلقائياً.</string>
+</resources>
